@@ -4,8 +4,8 @@ export const Projects = [
     name: 'Portofolio',
     slug: 'downnloader',
     img: 'downnloader',
-    demo: 'https://tiktok-downloader-lyntharx.vercel.app',
-    sourceCode: 'https://tiktok-downloader-lyntharx.vercel.app',
+    demo: 'https://www.lyntharx-downloader.my.id',
+    sourceCode: 'https://www.lyntharx-downloader.my.id',
     description:
       'website portofolio yang mempunyai menu/tools untuk mengunduh video/music melalui link tiktok agar tidak ada watermark dan lebih hd/jernih, cocok untuk di gunakan sehari-hari.',
   },
